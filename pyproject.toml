@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "b3ta-uploader"
+version = "1.0.0"
+description = "Interactive command-line uploader for the b3ta.lol file host"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+[project.scripts]
+b3ta = "b3ta_cli.cli:main"
+
+[tool.setuptools]
+packages = ["b3ta_cli"]
